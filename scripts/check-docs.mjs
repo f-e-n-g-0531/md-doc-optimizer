@@ -38,7 +38,8 @@ if (!fm) {
   const version = metadataVersion(fm);
   if (!name) {
     errors.push('SKILL.md frontmatter 缺少 name');
-  } else if (name[1] !== basename(root)) {
+  } else if (name[1] !== basename(root) && !basename(root).endsWith('-' + name[1])) {
+    // 本地镜像常用 owner-repo 目录名，而发布包使用技能名目录。
     errors.push(`SKILL.md name（${name[1]}）与目录名（${basename(root)}）不一致`);
   }
   if (!version) {
