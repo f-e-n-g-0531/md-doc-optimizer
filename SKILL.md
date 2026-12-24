@@ -1,10 +1,10 @@
 ---
 name: md-doc-optimizer
-description: Audit and optimize project Markdown documents — remove redundant or duplicated content, delete stale or invalid statements, and correct text that contradicts the code, commands, links, versions, or facts. Use when the user asks to clean up, prune, de-duplicate, refresh, or fact-check README, docs, or any .md files. Always verify against real evidence (code, git history, run commands) before rewriting; never beautify or invent content without proof.
+description: 审核并精简现有 Markdown 文档，依据代码、配置和实际命令核对事实。适用于“给 README 瘦身”“合并 docs 里的重复说明”“清掉过时的安装步骤”“检查失效链接”“核对参数和版本是否与代码一致”。不用于纯排版润色、营销文案、从零写长文或替产品做取舍。Audit, deduplicate or fact-check existing Markdown docs against the current implementation.
 license: MIT
 metadata:
   author: f-e-n-g-0531
-  version: "1.20.0"
+  version: "1.20.1"
 ---
 
 # Markdown 文档优化器
